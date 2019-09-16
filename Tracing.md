@@ -2,6 +2,11 @@
 
 ### pom.xml
 ```
+<properties>
+		<java.version>1.8</java.version>
+		<spring-cloud.version>Greenwich.SR2</spring-cloud.version>
+	</properties>
+
 <dependency>
 	<groupId>org.springframework.cloud</groupId>
 	<artifactId>spring-cloud-sleuth-zipkin</artifactId>
