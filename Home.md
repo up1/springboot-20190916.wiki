@@ -14,4 +14,13 @@ $docker image build -t demo:1.0.0 -f Dockerfile .
 
 // Create container
 $docker container run -d -p 9999:8080 demo:1.0.0
+
+// Push image to Docker Hub
+docker login
+docker image push demo:1.0.0
+
+docker image tag demo:1.0.0 somkiat/demo:1.0.0
+docker image push somkiat/demo:1.0.0
 ```
+
+
