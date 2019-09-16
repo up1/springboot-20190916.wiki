@@ -1,4 +1,4 @@
-## Distributed tracing with Zipkin
+## Distributed tracing with [Zipkin](https://zipkin.io/)
 
 ### pom.xml
 ```
