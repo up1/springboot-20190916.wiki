@@ -122,4 +122,5 @@ public class WorkshopHelloServiceApplication {
 ### Working with Docker
 ```
 $docker container run -d -p 9411:9411 --name zipkin openzipkin/zipkin
+$docker container run -d -p 9999:8080 --link zipkin:zipkin demo:1.0.0
 ```
