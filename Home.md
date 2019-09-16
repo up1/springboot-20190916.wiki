@@ -5,4 +5,5 @@ $cd springboot-20190916
 $docker container run --rm -w /src \
  -v $(pwd):/src \
  openjdk:8u222-jdk-stretch ./mvnw package
+$docker image pull openjdk:8u222-jre-stretch
 ```
