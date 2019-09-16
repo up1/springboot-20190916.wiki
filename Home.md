@@ -11,4 +11,7 @@ $docker image pull openjdk:8u222-jre-stretch
 
 // Build image
 $docker image build -t demo:1.0.0 -f Dockerfile .
+
+// Create container
+$docker container run -d -p 9999:8080 demo:1.0.0
 ```
