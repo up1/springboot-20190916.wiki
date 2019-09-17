@@ -124,3 +124,37 @@ public class WorkshopHelloServiceApplication {
 $docker container run -d -p 9411:9411 --name zipkin openzipkin/zipkin
 $docker container run -d -p 9999:8080 --link zipkin:zipkin demo:1.0.0
 ```
+
+## Working with Another services
+* Service 2 = https://github.com/up1/springboot-20190917
+
+### Service 1 -> Service 2 with REST Template
+
+File application.properties
+```
+# Bad way
+service2.url=http://localhost:8082 
+
+# Better way
+service2.url=${SERVICE2_URL} 
+```
+
+File Controller
+```
+@Autowired
+RestTemplate restTemplate;
+
+@Value("${service2.url}")
+private String service2Url;
+
+@Bean
+public RestTemplate getRestTemplate() {
+    return new RestTemplate();
+}
+
+@GetMapping("/call")
+public String callAnotherService() {
+    String result = restTemplate.getForObject(service2Url + "/target", String.class);
+    return result;
+}
+```
