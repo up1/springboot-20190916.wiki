@@ -32,3 +32,11 @@ management.endpoints.web.exposure.include=*
 * Configuration in file `prometheus.yml`
 * Restart Prometheus
 
+**5. Visualize data from Prometheus with Grafana**
+* [Download grafana](https://grafana.com/grafana/download)
+* Start Grafana `bin\grafana-server`
+* Open url=http://localhost:3000
+* Add datasource = Prometheus
+* Create dashboard ...
+* Have fun !!!
+
