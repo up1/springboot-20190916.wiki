@@ -98,6 +98,8 @@ output {
     hosts => ["elasticsearch"]
     manage_template => false
     index => "logging-%{+YYYY.MM.dd}"
+    user => "elastic"
+    password => "PKcAvNI23h4CFcpDzv1EhESG"
   }
 }
 ```
