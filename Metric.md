@@ -40,3 +40,19 @@ management.endpoints.web.exposure.include=*
 * Create dashboard ...
 * Have fun !!!
 
+### Create your metric
+```
+@Autowired
+private MeterRegistry meterRegistry;
+
+@GetMapping("/hi/{name}")
+public String hi(@PathVariable String name) {
+
+    // Metric name = tracking.user
+    Counter counter = meterRegistry.counter("tracking.user", "username", name);
+    counter.increment();
+
+    return "Hi, " + name;
+}
+```
+
