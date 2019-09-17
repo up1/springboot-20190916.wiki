@@ -4,3 +4,31 @@
 
 ## Step to implement in Spring Boot
 
+**1. Add dependency in file pom.xml**
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-actuator</artifactId>
+</dependency>
+
+<dependency>
+    <groupId>io.micrometer</groupId>
+    <artifactId>micrometer-registry-prometheus</artifactId>
+    <version>1.2.1</version>
+</dependency>
+```
+
+**2. Enable all url of Actuator in file application.properties**
+```
+management.endpoints.web.exposure.include=*
+```
+
+**3. Try to access /actuator/prometheus of service**
+
+**4. Download and install Prometheus**
+* https://prometheus.io/download/
+* Start with command `prometheus` or `prometheus.exe`
+* Open url=http://localhost:9090
+* Configuration in file `prometheus.yml`
+* Restart Prometheus
+
