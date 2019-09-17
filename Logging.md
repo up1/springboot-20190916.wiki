@@ -116,6 +116,7 @@ $mvnw spring-boot:run
 ```
 
 **6. Check data in Elasticsearch + Kibana**
-* URL = https://14b6a8d0af4e44c3a09e9996cc4824ec.ap-southeast-1.aws.found.io:9243
+* Elasticsearch URL = https://f7c53d2b1e15455f91151143e90b4352.ap-southeast-1.aws.found.io:9243
+* Kibana URL = https://14b6a8d0af4e44c3a09e9996cc4824ec.ap-southeast-1.aws.found.io:9243
 * Username=elastic
 * Password=PKcAvNI23h4CFcpDzv1EhESG
