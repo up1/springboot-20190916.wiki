@@ -1,6 +1,6 @@
 ## Centralize loggin with [ELK stack](https://www.elastic.co/)
 * Elasticsearch
-* Logstash
+* [Logstash](https://www.elastic.co/products/logstash)
 * Kibana
 
 ## Working with Spring Boot
@@ -25,8 +25,9 @@ File pom.xml
 </dependency>
 ```
 
-**2. Create file /src/main/java/resources/logback.xml**
-Send logs to Logstash with port 5044
+**2. working with Aoolication log with [Logback](https://logback.qos.ch/)**
+* Create file /src/main/java/resources/logback.xml
+* Send logs to Logstash with port 5044
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
